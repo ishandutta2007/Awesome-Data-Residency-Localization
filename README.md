@@ -1,48 +1,44 @@
-# Awesome-Data-Residency-Localization
+![Awesome Data Residency & Localization](assets/banner.svg)
 
-## Top Data Residency & Localization Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Residency-Localization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Residency-Localization?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Residency-Localization/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Data-Residency-Localization?style=flat-square&color=blue" alt="Last Commit"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Residency-Localization/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome Data Residency & Localization
 
+## 🚀 Top Data Residency, Data Sovereignty & Localization Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
 *Focused on Geo-Fenced Data Storage, Regional Edge Routing, Sovereign Data Privacy Vaults, Cross-Border Transfer Controls & Multi-Region Compliance*  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Residency, Data Localization, and Data Sovereignty**. These tools enforce geographic boundaries on where personal, financial, and healthcare data is stored, processed, and encrypted—helping organizations comply with strict data localization mandates (such as **GDPR**, **India's DPDP Act & RBI storage directives**, **HIPAA**, **Schrems II**, and **regional cloud sovereignty laws**) without fracturing global application architectures.
 
+**SaaS Leaders** include Microsoft EU Data Boundary, AWS Regions & Outposts, Google Cloud Assured Workloads / Data Residency, Cloudflare Data Localization Suite, OneTrust, Vanta, Immuta, Privacera, Skyflow, and InCountry.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Residency & Localization**. These tools enforce geographic boundaries on where personal, financial, and healthcare data is stored, processed, and encrypted—helping organizations comply with strict data localization mandates (such as GDPR, India's DPDP Act & RBI storage directives, HIPAA, Schrems II, and regional cloud sovereignty laws) without fracturing global application architectures.
-
-
-
-**Examples** include Cloudflare Data Localization Suite, InCountry, Skyflow, Privacera, Immuta, OneTrust, Vanta, AWS Regions & Outposts, Google Cloud Assured Workloads / Data Residency, and Microsoft EU Data Boundary (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for geo-distributed, region-pinned databases (`CockroachDB`, `YugabyteDB`, `TiDB`, `Citus`), sovereign data spaces & federated governance (`Eclipse Dataspace Components`, `Open Policy Agent (OPA)`, `Apache Ranger`), geo-routing edge proxies & sovereign storage (`Envoy Proxy`, `Traefik`, `MinIO`, `Ceph`), and privacy vaults & compliance automation (`Fides`, `OpenBao`, `Keycloak`) — ideal for platform architects, security engineers, and DPOs building sovereign multi-region infrastructure.
-
-
+**Open-Source Emphasis**: Expanded with major active projects for geo-distributed, region-pinned databases (`ClickHouse`, `TiDB`, `CockroachDB`, `Vitess`, `YugabyteDB`, `Citus`), sovereign data spaces & federated governance (`Eclipse Dataspace Components`, `Open Policy Agent (OPA)`, `Apache Ranger`, `Unity Catalog`, `Apache Gravitino`), geo-routing edge proxies & sovereign storage (`Traefik`, `MinIO`, `Kong`, `Envoy Proxy`, `Cilium`, `Ceph`), and privacy vaults & compliance automation (`HashiCorp Vault`, `OpenBao`, `Keycloak`, `Microsoft Presidio`, `Prowler`, `Fides`) — ideal for platform architects, security engineers, and DPOs building sovereign multi-region infrastructure.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+  - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
+---
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+## ☁️ SaaS / Hosted Platforms
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-### Sector Overview & Market Dynamics
+### 📊 Sector Overview & Market Dynamics
 
 The global data residency, localization, and sovereignty market is estimated at **$17 billion to $27.35 billion** (2025–2026), growing at a **16%–18% CAGR** as regional privacy mandates (GDPR, India's DPDP Act, APAC/LATAM localization laws) tighten. The sector is **moderately fragmented**: specialized startups dominate niche privacy vaults, tokenization, and cross-border compliance automation, while cloud hyperscalers (Microsoft, AWS, Google Cloud) increasingly embed native sovereign-cloud and regional boundary controls into their core platforms.
 
@@ -59,124 +55,116 @@ The global data residency, localization, and sovereignty market is estimated at 
 | **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault API featuring multi-region vault deployment, polymorphic encryption, and fine-grained residency isolation for sensitive PII, PCI, and PHI records. | **$24.5M** est. annual revenue ($100M–$400M+ est. valuation) | Starts at ~$194,500/year average contract value (ACV), priced by number of data subjects protected | No permanent free tier or self-serve free trial; custom evaluation sandbox available via sales demo |
 | **[InCountry](https://incountry.com)** | Data Residency-as-a-Service platform providing localized data storage, tokenization, and regulatory compliance across 100+ countries so global SaaS apps meet strict local storage laws. | **$4M–$5M** est. annual revenue ($150M+ peak valuation) | Custom quote based on country, record volume, bandwidth, and SaaS integrations (Professional multi-tenant & Enterprise single-tenant tiers) | No permanent free tier; free trial available for prospective enterprise customers via sales |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+  Cloud-native edge router and reverse proxy capable of inspecting GeoIP headers, JWT region claims, and tenant routing tables to direct traffic strictly to regional compute pods.
 
-
-- **[CockroachDB](https://github.com)**  
-
-  Cloud-native distributed SQL database featuring declarative multi-region survival goals and row-level `REGIONAL BY ROW` geo-partitioning to pin user records to specific geographic jurisdictions.
-
-
-
-- **[YugabyteDB](https://github.com)**  
-
-  High-performance PostgreSQL-compatible distributed SQL database supporting tablespace-based geo-partitioning and zone/region-pinned replicas for strict data residency compliance.
-
-
-
-- **[Eclipse Dataspace Components (EDC)](https://github.com)**  
-
-  Modular open-source framework implementing International Data Spaces (IDS) and Gaia-X standards for sovereign, policy-enforced cross-organizational and regional data exchange.
-
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
-  CNCF-graduated policy-as-code engine (`Rego`) used across API gateways, Kubernetes, and data platforms to block unauthorized cross-border data routing based on user/tenant jurisdiction.
-
-
-
-- **[Citus (PostgreSQL Extension)](https://github.com)**  
-
-  Open-source distributed PostgreSQL extension enabling tenant- and region-sharded architectures where customer data stays isolated on country-specific PostgreSQL worker nodes.
-
-
-
-- **[TiDB (PingCAP)](https://github.com)**  
-
-  Open-source distributed HTAP SQL database offering declarative SQL Placement Rules (`PLACEMENT POLICY`) to physically bind tables and partitions to specific cloud regions or data centers.
-
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, Kubernetes-native S3-compatible object storage engine enabling enterprises to deploy sovereign, air-gapped, or country-pinned object storage buckets with bucket-level replication rules.
 
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  High-performance columnar OLAP database supporting distributed shards and storage policies to pin analytical partitions and telemetry to specific geographic regions.
 
+- **[Kong Gateway (OSS)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+  Cloud-native API gateway with GeoIP and dynamic upstream routing plugins to enforce regional API termination and local payload residency.
 
-- **[Fides (Ethyca)](https://github.com)**  
+- **[TiDB (PingCAP)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+  Open-source distributed HTAP SQL database offering declarative SQL Placement Rules (`PLACEMENT POLICY`) to physically bind tables and partitions to specific cloud regions or data centers.
 
-  Open-source privacy engineering platform enabling developers to declare data residency taxonomies as code and automate GDPR/CCPA/DPDP DSARs and deletion workflows.
-
-
-
-- **[OpenBao](https://github.com)** & **[HashiCorp Vault](https://github.com)**  
-
-  Open-source secrets management and encryption-as-a-service engines supporting regional Bring-Your-Own-Key (BYOK) KMS integration, local tokenization, and geo-isolated key rings.
-
-
-
-- **[Envoy Proxy](https://github.com)** & **[Traefik](https://github.com)**  
-
-  Cloud-native edge and service proxies capable of inspecting GeoIP headers, JWT region claims, and tenant routing tables to direct traffic strictly to regional compute pods.
-
-
-
-- **[Apache Ranger](https://github.com)**  
-
-  Enterprise open-source data security framework enforcing tag-based access control and row-level geo-filtering so regional analysts only query data residing within their jurisdiction.
-
-
-
-- **[Ceph](https://github.com)**  
-
-  Unified distributed storage system providing CRUSH placement maps to physically constrain block, file, and S3 object storage pools to specific racks, rooms, or geographic regions.
-
-
-
-- **[Keycloak](https://github.com)**  
-
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Open-source Identity and Access Management (IAM) platform supporting multi-realm regional user federation, custom locale/jurisdiction claims, and sovereign SSO authentication.
 
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+  Secrets management and encryption-as-a-service engine supporting regional Bring-Your-Own-Key (BYOK) KMS integration, local tokenization, and geo-isolated key rings.
 
+- **[Apache Kafka](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+  Distributed event streaming platform with MirrorMaker 2 supporting selective cross-border topic filtering (keeping raw PII regional while replicating only anonymized aggregates globally).
 
-- **[Apache APISIX](https://github.com)** & **[Kong Gateway (OSS)](https://github.com)**  
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+  Cloud-native distributed SQL database featuring declarative multi-region survival goals and row-level `REGIONAL BY ROW` geo-partitioning to pin user records to specific geographic jurisdictions.
 
-  High-throughput open-source API gateways featuring GeoIP plugins and dynamic upstream routing to enforce regional API termination and local payload residency.
-
-
-
-- **[NATS](https://github.com)** & **[Apache Kafka (MirrorMaker 2)](https://github.com)**  
-
-  Distributed messaging and streaming engines supporting region-pinned JetStream domains and selective cross-border topic filtering (replicating only anonymized aggregates globally).
-
-
-
-- **[OpenTofu](https://github.com)**  
-
+- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
   Open-source Infrastructure-as-Code engine enabling platform teams to codify identical, repeatable sovereign infrastructure stacks across multiple national cloud regions.
 
+- **[Envoy Proxy](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+  High-performance L7 edge and service proxy capable of inspecting GeoIP headers, JWT region claims, and locality-weighted routing to keep traffic inside regional boundaries.
 
+- **[Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+  eBPF-based Kubernetes networking and security platform enforcing strict egress policies that block unauthorized cross-region data transfers.
 
-- **[Prowler](https://github.com)**  
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  Database clustering system for horizontal scaling of MySQL supporting region-based sharding and cell-level keyspace placement for data residency.
 
-  Leading open-source Cloud Security Posture Management (CSPM) scanner continuously auditing AWS, Azure, GCP, and Kubernetes deployments for unapproved regions and compliance drift.
+- **[NATS](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+  Lightweight distributed messaging system supporting region-pinned JetStream domains and leaf-node topologies for sovereign edge-to-cloud data routing.
 
+- **[Apache APISIX](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+  Dynamic, real-time API gateway featuring GeoIP plugins and programmable routing to enforce regional API termination and local payload residency.
 
+- **[Ceph](https://github.com/ceph/ceph)** [![GitHub stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
+  Unified distributed storage system providing CRUSH placement maps to physically constrain block, file, and S3 object storage pools to specific racks, rooms, or geographic regions.
 
-### Additional Strong Open-Source Options
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+  Open-source Cloud Security Posture Management (CSPM) scanner continuously auditing AWS, Azure, GCP, and Kubernetes deployments for unapproved regions and compliance drift.
 
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  Distributed SQL query engine enabling federated analytics across regional data lakes without moving raw data across national borders.
 
+- **[Citus (PostgreSQL Extension)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+  Open-source distributed PostgreSQL extension enabling tenant- and region-sharded architectures where customer data stays isolated on country-specific PostgreSQL worker nodes.
 
-- **[Microsoft Presidio](https://github.com)** for redacting or tokenizing PII locally within a country border before exporting anonymized telemetry to global analytics warehouses.
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  CNCF-graduated policy-as-code engine (`Rego`) used across API gateways, Kubernetes, and data platforms to block unauthorized cross-border data routing based on user/tenant jurisdiction.
 
-- **[MaxMind GeoIP2 / IP2Location Open Libraries](https://github.com)** for edge IP geolocation lookup feeding regional routing and compliance rules.
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
+  Context-aware PII detection and anonymization SDK for redacting or tokenizing sensitive data locally within a country border before exporting telemetry globally.
 
-- **[Unity Catalog (Open Source)](https://github.com)** and **[Apache Gravitino](https://github.com)** for managing federated, geo-distributed lakehouse catalogs across regional object stores.
+- **[Crossplane](https://github.com/crossplane/crossplane)** [![GitHub stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
+  Kubernetes-native control plane framework for building sovereign multi-cloud infrastructure compositions with enforced regional guardrails.
 
-- **[Cilium](https://github.com)** for eBPF-based Kubernetes network policies enforcing strict egress rules that block unauthorized cross-region data transfers.
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+  High-performance PostgreSQL-compatible distributed SQL database supporting tablespace-based geo-partitioning and zone/region-pinned replicas for strict data residency compliance.
 
-- Many community **Terraform / OpenTofu Regional Guardrail Modules** enforcing strict region allowlists across multi-cloud accounts.
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Community-driven open-source fork of Vault providing secrets management, regional BYOK KMS integration, and geo-isolated encryption keys.
+
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+  Open, multi-modal catalog for managing federated, geo-distributed lakehouse tables, volumes, and AI assets across regional object stores.
+
+- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+  High-performance, geo-distributed, and federated metadata lakehouse catalog designed to manage data and AI assets across multiple regions and clouds.
+
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Enterprise open-source data security framework enforcing tag-based access control and row-level geo-filtering so regional analysts only query data residing within their jurisdiction.
+
+- **[Fides (Ethyca)](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+  Open-source privacy engineering platform enabling developers to declare data residency taxonomies as code and automate GDPR/CCPA/DPDP DSARs and deletion workflows.
+
+- **[Eclipse Dataspace Components (EDC)](https://github.com/eclipse-edc/Connector)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-edc/Connector?style=social&color=white)](https://github.com/eclipse-edc/Connector/stargazers)  
+  Modular open-source framework implementing International Data Spaces (IDS) and Gaia-X standards for sovereign, policy-enforced cross-organizational and regional data exchange.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Residency-Localization&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Residency-Localization&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Data Residency & Localization**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your team, architects, and privacy/compliance community
+
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4%EF%B8%8F%20Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor on GitHub" />
+</a>
