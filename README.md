@@ -42,65 +42,22 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global data residency, localization, and sovereignty market is estimated at **$17 billion to $27.35 billion** (2025–2026), growing at a **16%–18% CAGR** as regional privacy mandates (GDPR, India's DPDP Act, APAC/LATAM localization laws) tighten. The sector is **moderately fragmented**: specialized startups dominate niche privacy vaults, tokenization, and cross-border compliance automation, while cloud hyperscalers (Microsoft, AWS, Google Cloud) increasingly embed native sovereign-cloud and regional boundary controls into their core platforms.
 
-- **[Cloudflare Data Localization Suite](https://cloudflare.com)**  
-
-  Edge security and traffic control suite enabling enterprises to restrict TLS key storage, metadata inspection, and HTTP/worker processing strictly within designated regional boundaries.
-
-
-
-- **[InCountry](https://incountry.com)**  
-
-  Data Residency-as-a-Service platform providing localized data storage, tokenization, and regulatory compliance across 100+ countries so global SaaS apps meet strict local storage laws.
-
-
-
-- **[Skyflow](https://skyflow.com)**  
-
-  Zero-trust Data Privacy Vault API featuring multi-region vault deployment, polymorphic encryption, and fine-grained residency isolation for sensitive PII, PCI, and PHI records.
-
-
-
-- **[Microsoft EU Data Boundary](https://microsoft.com)**  
-
-  Comprehensive cloud residency commitment ensuring customer data and pseudonymized telemetry across Azure, Microsoft 365, Dynamics 365, and Power Platform stay inside the EU/EFTA.
-
-
-
-- **[Google Cloud Data Residency & Assured Workloads](https://google.com)**  
-
-  Cloud compliance control plane enforcing cryptographic key residency, personnel access boundaries, and strict regional resource location constraints across GCP services.
-
-
-
-- **[AWS Regions, Local Zones & AWS Outposts](https://amazon.com)**  
-
-  Global cloud infrastructure with IAM Region-Deny Service Control Policies (SCPs), KMS regional keys, and on-premises Outposts racks for strict national data sovereignty.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and privacy platform enforcing unified attribute-based access control, encryption, and region-aware data masking across multi-cloud data lakes.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data security platform automating geo-fenced attribute-based access policies (ABAC), dynamic masking, and cross-border query auditing across Snowflake, Databricks, and BigQuery.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise Trust Intelligence platform automating cross-border data transfer impact assessments (TIAs), regional consent routing, and regulatory residency mapping.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust management and compliance monitoring platform continuously verifying regional cloud configurations, encryption, and access controls for GDPR, ISO 27001, and SOC 2.
+| Product | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft EU Data Boundary](https://microsoft.com)** | Comprehensive cloud residency commitment ensuring customer data and pseudonymized telemetry across Azure, Microsoft 365, Dynamics 365, and Power Platform stay inside the EU/EFTA. | **$331.8B** FY26 revenue ($214.4B Microsoft Cloud) | Included with Azure/M365; EU Data Zone deployments carry percentage premiums over standard pay-as-you-go rates | Azure Free Tier: $200 credit for 30 days + 12 months of popular services + 55+ always-free services (EUDB requires paid enterprise workloads) |
+| **[AWS Regions, Local Zones & AWS Outposts](https://amazon.com)** | Global cloud infrastructure with IAM Region-Deny Service Control Policies (SCPs), KMS regional keys, and on-premises Outposts racks for strict national data sovereignty. | **$128.7B** FY25 AWS revenue ($184B+ annualized run rate in Q3 2026) | AWS Regions/SCPs: pay-as-you-go; Outposts Racks: 3-year term commitment (tens of thousands to hundreds of thousands USD) | AWS Free Tier: up to $200 credits for 6 months + 12-month trials (750 hrs/mo EC2 `t2.micro`/`t3.micro`, 5 GB S3) + Always Free (Lambda, DynamoDB); Outposts has no free tier |
+| **[Google Cloud Data Residency & Assured Workloads](https://google.com)** | Cloud compliance control plane enforcing cryptographic key residency, personnel access boundaries, and strict regional resource location constraints across GCP services. | **$58.7B** FY25 Google Cloud revenue ($30.7B Q3 2026) | Free for standard regional boundaries (pay underlying GCP usage); Premium tier adds 5%–20% surcharge on GCP usage in the folder | GCP Free Tier: $300 initial credit for 90 days + Always Free quotas (Compute Engine, BigQuery, Cloud Storage); Assured Workloads Premium has no free trial |
+| **[Cloudflare Data Localization Suite](https://cloudflare.com)** | Edge security and traffic control suite enabling enterprises to restrict TLS key storage, metadata inspection, and HTTP/worker processing strictly within designated regional boundaries. | **$2.73B** TTM revenue (Q3 2026) / $2.17B FY25 | Enterprise contract only (thousands of USD/month; not available on Free, Pro, or Business plans) | No free tier or self-serve free trial for DLS (Cloudflare offers a separate general Free plan for basic DNS/CDN) |
+| **[OneTrust](https://onetrust.com)** | Enterprise Trust Intelligence platform automating cross-border data transfer impact assessments (TIAs), regional consent routing, and regulatory residency mapping. | **$500M+ ARR** / **$4.5B** valuation | Starts at ~$10,000/year for basic entry packages; mid-market/enterprise $40,000–$500,000+/year | No self-serve free trial or free tier for the core platform (sales-guided PoC only; offers free standalone cookie banner/CCPA opt-out tools) |
+| **[Vanta](https://vanta.com)** | Automated trust management and compliance monitoring platform continuously verifying regional cloud configurations, encryption, and access controls for GDPR, ISO 27001, and SOC 2. | **$400M+ ARR** / **$4.15B** valuation | Starts at ~$7,500–$14,000/year (Essentials, single framework); ~$5,000+/year per additional framework | No permanent free tier; 5–7 day guided production trial available via sales demo |
+| **[Immuta](https://immuta.com)** | Cloud data security platform automating geo-fenced attribute-based access policies (ABAC), dynamic masking, and cross-border query auditing across Snowflake, Databricks, and BigQuery. | **$100M–$115M** est. ARR / **$1B** valuation | Custom per-user/data-volume enterprise quotes (public procurement lists several thousand USD/year per power/policy user) | No permanent free tier; sales-assisted free trial / PoC available upon request |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and privacy platform enforcing unified attribute-based access control, encryption, and region-aware data masking across multi-cloud data lakes. | **$22M–$38.5M** est. annual revenue ($63.5M–$68M total funding) | Custom enterprise quote (available via sales or AWS Marketplace) | No permanent free tier; guided free trial / test-drive available for PrivaceraCloud upon request |
+| **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault API featuring multi-region vault deployment, polymorphic encryption, and fine-grained residency isolation for sensitive PII, PCI, and PHI records. | **$24.5M** est. annual revenue ($100M–$400M+ est. valuation) | Starts at ~$194,500/year average contract value (ACV), priced by number of data subjects protected | No permanent free tier or self-serve free trial; custom evaluation sandbox available via sales demo |
+| **[InCountry](https://incountry.com)** | Data Residency-as-a-Service platform providing localized data storage, tokenization, and regulatory compliance across 100+ countries so global SaaS apps meet strict local storage laws. | **$4M–$5M** est. annual revenue ($150M+ peak valuation) | Custom quote based on country, record volume, bandwidth, and SaaS integrations (Professional multi-tenant & Enterprise single-tenant tiers) | No permanent free tier; free trial available for prospective enterprise customers via sales |
 
 
 
